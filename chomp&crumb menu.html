@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chomp & Crumb Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1></h1>
+        <p></p>
+    </header>
+
+
+    <!-- MENU -->
+    <section class="menu">
+
+        <h2>Our Menu</h2>
+
+        <div class="menu-item"
+            onclick="showImage('1.jpg', 'Bacon Cheeseburger')">
+
+            <img src="1.jpg" class="food-thumb">
+
+            <div class="food-info">
+                <div class="top">
+                    <h3>Bacon Cheeseburger</h3>
+                    <span>₱SSS</span>
+                </div>
+                <p>JBrioche Bun, Bacon, Beef Patty, Cheese Slice, Truffle Mayo, Onion, Tomato, Lettuce, Ketchup.</p>
+            </div>
+
+        </div>
+
+        <div class="menu-item"
+            onclick="showImage('IMG_20240309_102610(1).jpg','Bacon BBQ Burger')">
+
+            <img src="IMG_20240309_102610(1).jpg" class="food-thumb">
+
+            <div class="food-info">
+                <div class="top">
+                    <h3>Bacon BBQ Burger</h3>
+                    <span>₱SSS</span>
+                </div>
+                <p>Brioche Bun, BBQ Sauce, Bacon, Beef Patty, Cheese Slice, Truffle Mayo, Caramelized Onion.</p>
+            </div>
+
+        </div>
+
+        <div class="menu-item"
+            onclick="showImage('IMG_20240309_102113(1).jpg','Bacon Mushroom Melt')">
+
+            <img src="IMG_20240309_102113(1).jpg" class="food-thumb">
+
+            <div class="food-info">
+                <div class="top">
+                    <h3>Bacon Mushroom Melt</h3>
+                    <span>₱SSS</span>
+                </div>
+                <p>Brioche Bun, Cheese Sauce, Bacon, Beef Patty, Cheese Slice, Mushrooms.</p>
+            </div>
+
+        </div>
+
+        <div class="menu-item"
+            onclick="showImage('3.jpg','4-Cheese Quarter Pounder')">
+
+            <img src="3.jpg" class="food-thumb">
+
+            <div class="food-info">
+                <div class="top">
+                    <h3>4-Cheese Quarter Pounder</h3>
+                    <span>₱SSS</span>
+                </div>
+                <p>Brioche Bun, Beef Patty, Mozzarela Cheese, White Cheddar Cheese, American Cheddar Cheese, Cheese Sauce.</p>
+            </div>
+
+        </div>
+
+        <div class="menu-item"
+            onclick="showImage('2.jpg','Chomp House Classic')">
+
+            <img src="2.jpg" class="food-thumb">
+
+            <div class="food-info">
+                <div class="top">
+                    <h3>Chomp House Classic</h3>
+                    <span>₱SSS</span>
+                </div>
+                <p>Brioche Bun, Beef Patty, 2x Cheese Slice, C&C Secret Sauce, Heap of Caramelized Onions.</p>
+            </div>
+
+        </div>
+
+        <div class="menu-item"
+            onclick="showImage('4.jpg','Jalapeño Burger')">
+
+            <img src="4.jpg" class="food-thumb">
+
+            <div class="food-info">
+                <div class="top">
+                    <h3>Jalapeño Burger</h3>
+                    <span>₱SSS</span>
+                </div>
+                <p>Brioche Bun, Beef Patty, Cheese Slice, Jalapeño Salsa, Lettuce, Ketchup.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- IMAGE MODAL -->
+    <div id="imageModal" class="modal">
+
+        <span class="close" onclick="closeImage()">&times;</span>
+
+        <img id="modalImg" src="" alt="Food Image">
+
+        <h2 id="modalTitle"></h2>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Chomp & Crumb</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
